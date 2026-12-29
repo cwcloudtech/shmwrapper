@@ -32,7 +32,8 @@ build-and-test:
   tags:
     - shmwrapper
 
-arm32:
+# Disabled: there is no ARM runner any more. Remove the leading dot to enable the job again.
+.arm32:
   stage: deliver
   script:
     - setsid ./ci/docker-deliver.sh "arm" "shmwrapper" "1.0"
