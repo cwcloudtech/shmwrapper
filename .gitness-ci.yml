@@ -22,7 +22,7 @@ build-and-test:
     refs:
       - /^(master.*)$/
     changes:
-      - .gitlab-ci.yml
+      - .gitness-ci.yml
       - shmwrapper.c
       - utils.c
       - utils.h
@@ -41,7 +41,7 @@ build-and-test:
     refs:
       - /^(master.*)$/
     changes:
-      - .gitlab-ci.yml
+      - .gitness-ci.yml
       - shmwrapper.c
       - utils.c
       - utils.h
@@ -60,7 +60,7 @@ x86:
     refs:
       - /^(master.*)$/
     changes:
-      - .gitlab-ci.yml
+      - .gitness-ci.yml
       - shmwrapper.c
       - utils.c
       - utils.h
